@@ -145,6 +145,8 @@ local SH = (function()
     return M
 end)()
 
+-- the decompiled body reads globals (game, table, string...) through `C`, which the decompiler never defined
+local C = (getfenv and getfenv()) or _G
 -- Scarlet Hub | original logic: deobfuscated 'Superstar Baseball' script (author unknown)
 
 local _U = {}
