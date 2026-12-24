@@ -23,6 +23,14 @@ by marcus | Discord: https://discord.gg/e7pfkXWyyP
 loadstring(game:HttpGet("https://raw.githubusercontent.com/REALscarlethub/scarlethub/main/ScarletHub.luau"))()
 ```
 
+### Obfuscated build
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/REALscarlethub/scarlethub/main/ScarletHub.obf.lua"))()
+```
+
+Also untested.
+
 ### Credits
 
 Functionality is based on a deobfuscated copy of a "Superstar Baseball" script. Original author unknown; all credit for the original logic goes to them.
